@@ -1,3 +1,7 @@
+# 0.8.0
+
+- relax numo-narray-alt upper bound to < 0.13.0.
+
 # 0.7.0
 
 - relax numo-narray-alt upper bound to < 0.12.0.
